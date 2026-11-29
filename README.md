@@ -19,14 +19,14 @@
 
 A music client for YouTube Music, based on Metrolist.
 
-TetherTunes is an independently developed project built on the Metrolist 13 codebase. It follows its own development direction and does not aim to synchronize with the upstream project.
+TetherTunes is an independently developed project built on the Metrolist codebase. It follows its own development direction and does not aim to synchronize with the upstream project.
 
 ## Features
 
 - YouTube Music playback
 - Lyrics support
 - Lyrics translation using Google Translate
-- Music library and playlist features inherited from the Metrolist 13 foundation
+- Music library and playlist features inherited from the Metrolist foundation
 
 > The feature list is being refined as TetherTunes development progresses. Availability may vary by build.
 
