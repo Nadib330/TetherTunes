@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="fastlane/metadata/android/en-US/images/icon2.png" alt="MetroLoop app icon" width="160" />
+<img src="fastlane/metadata/android/en-US/images/icon2.png" alt="TetherTunes app icon" width="160" />
 
 <h2 id="screenshots">Screenshots</h2>
 
@@ -19,7 +19,7 @@
 
 A music client for YouTube Music, based on Metrolist 13.
 
-MetroLoop is an independently developed project built on the Metrolist 13 codebase. It follows its own development direction and does not aim to synchronize with the upstream project.
+TetherTunes is an independently developed project built on the Metrolist 13 codebase. It follows its own development direction and does not aim to synchronize with the upstream project.
 
 ## Features
 
@@ -28,26 +28,26 @@ MetroLoop is an independently developed project built on the Metrolist 13 codeba
 - Lyrics translation using Google Translate
 - Music library and playlist features inherited from the Metrolist 13 foundation
 
-> The feature list is being refined as MetroLoop development progresses. Availability may vary by build.
+> The feature list is being refined as TetherTunes development progresses. Availability may vary by build.
 
 ## Project direction
 
-MetroLoop is developed independently. Its focus includes:
+TetherTunes is developed independently. Its focus includes:
 
 - Cleaning up legacy and unnecessary code inherited from the base project.
 - Removing obsolete upstream update-related implementation.
-- Keeping the functionality that remains useful to MetroLoop.
+- Keeping the functionality that remains useful to TetherTunes.
 - Making selected replacements and changes independently of upstream development.
 
 ## Credits
 
-MetroLoop is based on [Metrolist](https://github.com/MetrolistGroup/Metrolist), specifically its version 13 codebase.
+TetherTunes is based on [Metrolist](https://github.com/MetrolistGroup/Metrolist), specifically its version 13 codebase.
 
 Thanks to the Metrolist developers and contributors for their original work.
 
 ## Disclaimer
 
-MetroLoop is an independent project and is not affiliated with, funded, authorized, or endorsed by YouTube, Google LLC, or the Metrolist project.
+TetherTunes is an independent project and is not affiliated with, funded, authorized, or endorsed by YouTube, Google LLC, or the Metrolist project.
 
 YouTube, YouTube Music, and Google Translate are trademarks of Google LLC. All trademarks and intellectual property rights belong to their respective owners.
 
@@ -55,7 +55,7 @@ Use of third-party services is subject to their respective terms and policies.
 
 ## License
 
-MetroLoop is derived from Metrolist. See the repository's `LICENSE` file and retained copyright notices for the applicable license terms.
+TetherTunes is derived from Metrolist. See the repository's `LICENSE` file and retained copyright notices for the applicable license terms.
 
 ---
 
