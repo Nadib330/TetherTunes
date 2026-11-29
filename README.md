@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="fastlane/metadata/android/en-US/images/svgviewer-png-output.png" alt="MetroLoop app icon" width="160" />
+<img src="fastlane/metadata/android/en-US/images/icon2.png" alt="MetroLoop app icon" width="160" />
 
 <h2 id="screenshots">Screenshots</h2>
 
