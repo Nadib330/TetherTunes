@@ -41,7 +41,7 @@ TetherTunes is developed independently. Its focus includes:
 
 ## Credits
 
-TetherTunes is based on [Metrolist](https://github.com/MetrolistGroup/Metrolist), specifically its version 13 codebase.
+TetherTunes is based on [Metrolist](https://github.com/MetrolistGroup/Metrolist).
 
 Thanks to the Metrolist developers and contributors for their original work.
 
