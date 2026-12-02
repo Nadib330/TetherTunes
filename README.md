@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="fastlane/metadata/android/en-US/images/icon2.png" alt="TetherTunes app icon" width="160" />
+<img src="fastlane/metadata/android/en-US/images/icon.png" alt="TetherTunes app icon" width="160" />
 
 <h2 id="screenshots">Screenshots</h2>
 
